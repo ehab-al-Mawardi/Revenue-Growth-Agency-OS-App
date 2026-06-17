@@ -1,0 +1,50 @@
+{
+  "common": {
+    "appName": "Agency OS",
+    "appDescription": "Revenue Growth Agency Operating System"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "users": "Users & Roles",
+    "clients": "Clients",
+    "projects": "Projects",
+    "tasks": "Tasks",
+    "agents": "Agents",
+    "approvals": "Approvals",
+    "vault": "Access Vault",
+    "reports": "Reports",
+    "memory": "Memory",
+    "integrations": "MCP/API Hub",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome to Agency OS",
+    "subtitle": "Your revenue growth command center",
+    "stats": {
+      "activeClients": "Active Clients",
+      "activeProjects": "Active Projects",
+      "pendingTasks": "Pending Tasks",
+      "activeAgents": "Active Agents"
+    },
+    "placeholder": "Dashboard widgets and KPIs will be built in later phases."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "placeholder": {
+    "title": "Coming Soon",
+    "description": "This page will be implemented in a future phase.",
+    "backToDashboard": "Back to Dashboard"
+  },
+  "sidebar": {
+    "collapse": "Collapse sidebar",
+    "expand": "Expand sidebar"
+  }
+}

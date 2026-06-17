@@ -1,0 +1,50 @@
+{
+  "common": {
+    "appName": "نظام الوكالة",
+    "appDescription": "نظام تشغيل وكالة نمو الإيرادات"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "users": "المستخدمون والأدوار",
+    "clients": "العملاء",
+    "projects": "المشاريع",
+    "tasks": "المهام",
+    "agents": "الوكلاء",
+    "approvals": "الموافقات",
+    "vault": "خزنة الوصول",
+    "reports": "التقارير",
+    "memory": "الذاكرة",
+    "integrations": "مركز MCP/API",
+    "settings": "الإعدادات"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "مرحباً بك في نظام الوكالة",
+    "subtitle": "مركز قيادة نمو إيراداتك",
+    "stats": {
+      "activeClients": "العملاء النشطون",
+      "activeProjects": "المشاريع النشطة",
+      "pendingTasks": "المهام المعلقة",
+      "activeAgents": "الوكلاء النشطون"
+    },
+    "placeholder": "سيتم بناء أدوات ورسوم لوحة التحكم في المراحل اللاحقة."
+  },
+  "theme": {
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية"
+  },
+  "placeholder": {
+    "title": "قريباً",
+    "description": "سيتم تنفيذ هذه الصفحة في مرحلة لاحقة.",
+    "backToDashboard": "العودة إلى لوحة التحكم"
+  },
+  "sidebar": {
+    "collapse": "طي القائمة",
+    "expand": "توسيع القائمة"
+  }
+}
